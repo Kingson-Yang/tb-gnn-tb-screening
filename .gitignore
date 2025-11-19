@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual envs
+venv/
+.env/
+.venv/
+
+# Conda / installers
+Miniforge3-Darwin-arm64.sh
+
+# Large data / model files
+data/
+molecule_graphs.pt
+gin_classifier.pt
+*.pt
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
